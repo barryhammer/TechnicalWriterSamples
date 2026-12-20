@@ -14,21 +14,26 @@ This is a fictional technical writing sample created for portfolio demonstration
 ====
 
 == Acronyms
-The following acronyms are used throughout this document.
 
-[cols="1,2", options="header"]
+This is a list of the acronyms used throughout this document.
+
+[cols="1,3", options="header"]
 |===
-| Acronym | Description |
-| **APN**| Access Point Name| 
-| **DNS**| Domain Name System| 
-| **FQDN**| Fully Qualified Domain Name| 
-| **IC**| Integrated Circuit| 
-| **LTE-M**| Long-Term Evolution for Machines| 
-| **NB-IoT**| Narrowband Internet of Things| 
-| **PDN**| Packet Data Network| 
-| **UDP** | User Datagram Protocol| 
+| Acronym | Definition
+
+| *APN* | Access Point Name
+| *DNS* | Domain Name System
+| *FQDN* | Fully Qualified Domain Name
+| *IC* | Integrated Circuit
+| *LTE-M* | Long-Term Evolution for Machines
+| *NB-IoT* | Narrowband Internet of Things
+| *PDN* | Packet Data Network
+| *UDP* | User Datagram Protocol
+|===
 
 == Configurations
+
+Users typically modify the network and DNS configuration parameters to tailor how the **Helios-IoT X1** modem connects to cellular networks and resolves hostnames for their specific IoT deployment. For example, you may want to update these settings to assign a carrier Access Point Name, specify a primary DNS server, choose the PDN IP version, control international roaming behavior, or tune DNS query timeouts, retry limits, caching, and transport protocols.
 
 All the parameters in this table can be changed by using the `AT%SETACFG` command.
 
