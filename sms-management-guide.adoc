@@ -15,15 +15,24 @@ This is a fictional technical writing sample created for portfolio demonstration
 
 == Acronyms
 
-* **AT** – Attention (command set prefix)
-* **IC** – Integrated Circuit
-* **PDU** – Protocol Data Unit
-* **SIM** – Subscriber Identity Module
-* **SMS** – Short Message Service
-* **SMSC** – Short Message Service Center
-* **URC** – Unsolicited Result Code
+This is a list of the acronyms used throughout this document.
+
+[cols="1,3", options="header"]
+|===
+| Acronym | Definition
+
+| *AT* | Attention (command set prefix)
+| *IC* | Integrated Circuit
+| *PDU* | Protocol Data Unit
+| *SIM* | Subscriber Identity Module
+| *SMS* | Short Message Service
+| *SMSC* | Short Message Service Center
+| *URC* | Unsolicited Result Code
+|===
 
 == Configurations
+
+Users typically modify the SMS configuration parameters to tailor how the **Helios-IoT X1** modem handles messaging for their specific IoT deployment. For example, you may want to update these settings to specify a carrier SMS Center address, control local message storage capacity, select the character encoding format for outbound text, enable real-time arrival notifications to the host IC, switch between text and PDU formats, decide whether incoming messages are stored or forwarded immediately, or restrict traffic to authorized senders.
 
 All SMS parameters in the table below can be changed using the `at%setacfg` command.
 
